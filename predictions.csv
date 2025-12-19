@@ -1,0 +1,311 @@
+document_id,entity,pred_type,method
+ru-10,Brexit,EVT,deepseek
+ru-10,Альбиона,LOC,deepseek
+ru-10,Альбионе,LOC,deepseek
+ru-10,Борис Джонсон,PER,deepseek
+ru-10,Британии,LOC,deepseek
+ru-10,Британия,LOC,deepseek
+ru-10,Брюсселе,OTHER,deepseek
+ru-10,Брюсселем,OTHER,deepseek
+ru-10,Брюссель,LOC,deepseek
+ru-10,Брюсселю,OTHER,deepseek
+ru-10,Брюсселя,OTHER,deepseek
+ru-10,Джонсон,PER,deepseek
+ru-10,Джонсона,OTHER,deepseek
+ru-10,ЕС,ORG,deepseek
+ru-10,Еврокомиссия,ORG,deepseek
+ru-10,Европа,OTHER,deepseek
+ru-10,Европе,OTHER,deepseek
+ru-10,Европейскому,OTHER,deepseek
+ru-10,Европой,LOC,deepseek
+ru-10,Европы,LOC,deepseek
+ru-10,Евросоюза,OTHER,deepseek
+ru-10,Евросоюзом,OTHER,deepseek
+ru-10,Консервативной партии,OTHER,deepseek
+ru-10,Ла-Манша,LOC,deepseek
+ru-10,Лондон,LOC,deepseek
+ru-10,Лондона,OTHER,deepseek
+ru-10,Лондоне,OTHER,deepseek
+ru-10,Лондону,OTHER,deepseek
+ru-10,Международного валютного фонда,OTHER,deepseek
+ru-10,Мишелю Барнье,OTHER,deepseek
+ru-10,Мэй,PER,deepseek
+ru-10,Себастьян Курц,PER,deepseek
+ru-10,Северную Ирландию,LOC,deepseek
+ru-10,Соединенного Королевства,LOC,deepseek
+ru-10,Тереза Мэй,PER,deepseek
+ru-10,Терезу,OTHER,deepseek
+ru-10,брекзит,EVT,deepseek
+ru-10,брекзита,OTHER,deepseek
+ru-10,брекзиту,OTHER,deepseek
+ru-10,брексит,OTHER,deepseek
+ru-10,британском парламенте,OTHER,deepseek
+ru-10,британскому парламентам,OTHER,deepseek
+ru-10,лейбористы,ORG,deepseek
+ru-10,тори,ORG,deepseek
+ru-11,Brexit,EVT,deepseek
+ru-11,Reuters,ORG,deepseek
+ru-11,«Брекзита»,OTHER,deepseek
+ru-11,«Брексите»,OTHER,deepseek
+ru-11,Англии,LOC,deepseek
+ru-11,Брюсселю,LOC,deepseek
+ru-11,Великобритании,LOC,deepseek
+ru-11,ЕС,ORG,deepseek
+ru-11,Зальцбурге,LOC,deepseek
+ru-11,Ирландией,LOC,deepseek
+ru-11,Консервативной партии,ORG,deepseek
+ru-11,Лондона,OTHER,deepseek
+ru-11,Лондону,LOC,deepseek
+ru-11,Меркель,PER,deepseek
+ru-11,Мишелю Барнье,OTHER,deepseek
+ru-11,Мэй,OTHER,deepseek
+ru-11,Северной Ирландией,OTHER,deepseek
+ru-11,Тереза Мэй,PER,deepseek
+ru-11,Терезы Мэй,OTHER,deepseek
+ru-11,Туска,PER,deepseek
+ru-1000,Brexit,EVT,deepseek
+ru-1000,The Guardian,ORG,deepseek
+ru-1000,Борис Джонсон,PER,deepseek
+ru-1000,Бориса Джонсона,OTHER,deepseek
+ru-1000,Бориса,OTHER,deepseek
+ru-1000,Великобритании,LOC,deepseek
+ru-1000,Джонсон,OTHER,deepseek
+ru-1000,Дэвид Дэвис,PER,deepseek
+ru-1000,ЕС,ORG,deepseek
+ru-1000,МИД Соединенного Королевства,OTHER,deepseek
+ru-1000,Подробности.ua,OTHER,deepseek
+ru-1000,Стив Бейкер,PER,deepseek
+ru-1000,Тереза Мэй,PER,deepseek
+ru-1000,УНН,ORG,deepseek
+ru-1001,Associated Press,ORG,deepseek
+ru-1001,Brexit,EVT,deepseek
+ru-1001,Борис Джонсон,PER,deepseek
+ru-1001,Бориса,OTHER,deepseek
+ru-1001,Великобритании,LOC,deepseek
+ru-1001,Джонсон,OTHER,deepseek
+ru-1001,Джонсона,OTHER,deepseek
+ru-1001,ЕС,ORG,deepseek
+ru-1001,Евросоюза,ORG,deepseek
+ru-1001,МИД Британии,OTHER,deepseek
+ru-1001,Мэй,OTHER,deepseek
+ru-1001,Соединенного Королевства,LOC,deepseek
+ru-1001,Тереза Мэй,PER,deepseek
+ru-1002,Бориса Джонсона,OTHER,deepseek
+ru-1002,Брекзит,EVT,deepseek
+ru-1002,Великобритании,LOC,deepseek
+ru-1002,Дэвид Дэвис,PER,deepseek
+ru-1002,ЕС,ORG,deepseek
+ru-1002,Евросоюза,ORG,deepseek
+ru-1002,Тереза Мей,PER,deepseek
+ru-1003,Борис Джонсон,PER,deepseek
+ru-1003,Великобритании,LOC,deepseek
+ru-1003,Даунинг-Стрит,ORG,deepseek
+ru-1003,Джонсона,OTHER,deepseek
+ru-1003,Дэвид Дэвис,PER,deepseek
+ru-1003,Евросоюза,LOC,deepseek
+ru-1003,Мэй,OTHER,deepseek
+ru-1003,Рейтер,ORG,deepseek
+ru-1003,Тереза Мэй,PER,deepseek
+ru-1003,брекзита,EVT,deepseek
+ru-1004,Brexit,EVT,deepseek
+ru-1004,Борис Джонсон,PER,deepseek
+ru-1004,Германии,LOC,deepseek
+ru-1004,Джонсон,OTHER,deepseek
+ru-1004,Джонсона,OTHER,deepseek
+ru-1004,Дэвид Дэвис,PER,deepseek
+ru-1004,Дэвис,OTHER,deepseek
+ru-1004,ЕС,OTHER,deepseek
+ru-1004,Евросоюзом,OTHER,deepseek
+ru-1004,Западных Балкан,LOC,deepseek
+ru-1004,Консервативной партии,ORG,deepseek
+ru-1004,Лондоне,LOC,deepseek
+ru-1004,МИД Великобритании,OTHER,deepseek
+ru-1004,МИД,OTHER,deepseek
+ru-1004,Мэй,OTHER,deepseek
+ru-1004,Польши,LOC,deepseek
+ru-1004,ТАСС,ORG,deepseek
+ru-1004,Терезы Мэй,OTHER,deepseek
+ru-1005,Brexit,EVT,deepseek
+ru-1005,Борис Джонсон,PER,deepseek
+ru-1005,Бориса Джонсона,OTHER,deepseek
+ru-1005,Борисом Джонсоном,OTHER,deepseek
+ru-1005,Великобритании,LOC,deepseek
+ru-1005,Джонсон,OTHER,deepseek
+ru-1005,Джонсона,OTHER,deepseek
+ru-1005,Дэвида Дэвиса,OTHER,deepseek
+ru-1005,Дэвидом Дэвисом,OTHER,deepseek
+ru-1005,Дэвиса,OTHER,deepseek
+ru-1005,ЕС,ORG,deepseek
+ru-1005,Евросоюза,ORG,deepseek
+ru-1005,Евросоюзом,OTHER,deepseek
+ru-1005,МИД,OTHER,deepseek
+ru-1005,Мэй,OTHER,deepseek
+ru-1005,Тереза Мэй,PER,deepseek
+ru-1006,Brexit,EVT,deepseek
+ru-1006,Facebook,PRO,deepseek
+ru-1006,Борис Джонсон,PER,deepseek
+ru-1006,Бориса Джонсона,OTHER,deepseek
+ru-1006,Британии,LOC,deepseek
+ru-1006,Великобритании,OTHER,deepseek
+ru-1006,Джонсона,OTHER,deepseek
+ru-1006,Захарова,OTHER,deepseek
+ru-1006,Захаровой,OTHER,deepseek
+ru-1006,МИД России,ORG,deepseek
+ru-1006,Мария Захарова,PER,deepseek
+ru-1006,Мэй,OTHER,deepseek
+ru-1006,Т. Мэй,OTHER,deepseek
+ru-10,Brexit,LOC,linearsvc
+ru-10,Альбиона,LOC,linearsvc
+ru-10,Альбионе,LOC,linearsvc
+ru-10,Борис Джонсон,LOC,linearsvc
+ru-10,Британии,LOC,linearsvc
+ru-10,Британия,LOC,linearsvc
+ru-10,Брюсселе,LOC,linearsvc
+ru-10,Брюсселем,LOC,linearsvc
+ru-10,Брюссель,LOC,linearsvc
+ru-10,Брюсселю,LOC,linearsvc
+ru-10,Брюсселя,LOC,linearsvc
+ru-10,Джонсон,LOC,linearsvc
+ru-10,Джонсона,LOC,linearsvc
+ru-10,ЕС,LOC,linearsvc
+ru-10,Еврокомиссия,LOC,linearsvc
+ru-10,Европа,LOC,linearsvc
+ru-10,Европе,LOC,linearsvc
+ru-10,Европейскому,LOC,linearsvc
+ru-10,Европой,LOC,linearsvc
+ru-10,Европы,LOC,linearsvc
+ru-10,Евросоюза,LOC,linearsvc
+ru-10,Евросоюзом,LOC,linearsvc
+ru-10,Консервативной партии,LOC,linearsvc
+ru-10,Ла-Манша,LOC,linearsvc
+ru-10,Лондон,LOC,linearsvc
+ru-10,Лондона,LOC,linearsvc
+ru-10,Лондоне,LOC,linearsvc
+ru-10,Лондону,LOC,linearsvc
+ru-10,Международного валютного фонда,LOC,linearsvc
+ru-10,Мишелю Барнье,LOC,linearsvc
+ru-10,Мэй,LOC,linearsvc
+ru-10,Себастьян Курц,LOC,linearsvc
+ru-10,Северную Ирландию,LOC,linearsvc
+ru-10,Соединенного Королевства,LOC,linearsvc
+ru-10,Тереза Мэй,LOC,linearsvc
+ru-10,Терезу,LOC,linearsvc
+ru-10,брекзит,LOC,linearsvc
+ru-10,брекзита,LOC,linearsvc
+ru-10,брекзиту,LOC,linearsvc
+ru-10,брексит,LOC,linearsvc
+ru-10,британском парламенте,LOC,linearsvc
+ru-10,британскому парламентам,LOC,linearsvc
+ru-10,лейбористы,LOC,linearsvc
+ru-10,тори,LOC,linearsvc
+ru-11,Brexit,EVT,linearsvc
+ru-11,Reuters,PER,linearsvc
+ru-11,«Брекзита»,PER,linearsvc
+ru-11,«Брексите»,PER,linearsvc
+ru-11,Англии,PER,linearsvc
+ru-11,Брюсселю,PER,linearsvc
+ru-11,Великобритании,LOC,linearsvc
+ru-11,ЕС,ORG,linearsvc
+ru-11,Зальцбурге,PER,linearsvc
+ru-11,Ирландией,PER,linearsvc
+ru-11,Консервативной партии,ORG,linearsvc
+ru-11,Лондона,PER,linearsvc
+ru-11,Лондону,PER,linearsvc
+ru-11,Меркель,PER,linearsvc
+ru-11,Мишелю Барнье,PER,linearsvc
+ru-11,Мэй,PER,linearsvc
+ru-11,Северной Ирландией,PER,linearsvc
+ru-11,Тереза Мэй,PER,linearsvc
+ru-11,Терезы Мэй,PER,linearsvc
+ru-11,Туска,PER,linearsvc
+ru-1000,Brexit,PRO,linearsvc
+ru-1000,The Guardian,PRO,linearsvc
+ru-1000,Борис Джонсон,PRO,linearsvc
+ru-1000,Бориса Джонсона,PRO,linearsvc
+ru-1000,Бориса,PRO,linearsvc
+ru-1000,Великобритании,PRO,linearsvc
+ru-1000,Джонсон,PRO,linearsvc
+ru-1000,Дэвид Дэвис,PRO,linearsvc
+ru-1000,ЕС,PRO,linearsvc
+ru-1000,МИД Соединенного Королевства,PRO,linearsvc
+ru-1000,Подробности.ua,PRO,linearsvc
+ru-1000,Стив Бейкер,PRO,linearsvc
+ru-1000,Тереза Мэй,PRO,linearsvc
+ru-1000,УНН,PRO,linearsvc
+ru-1001,Associated Press,ORG,linearsvc
+ru-1001,Brexit,EVT,linearsvc
+ru-1001,Борис Джонсон,PER,linearsvc
+ru-1001,Бориса,PER,linearsvc
+ru-1001,Великобритании,PER,linearsvc
+ru-1001,Джонсон,PER,linearsvc
+ru-1001,Джонсона,PER,linearsvc
+ru-1001,ЕС,ORG,linearsvc
+ru-1001,Евросоюза,ORG,linearsvc
+ru-1001,МИД Британии,ORG,linearsvc
+ru-1001,Мэй,PER,linearsvc
+ru-1001,Соединенного Королевства,PER,linearsvc
+ru-1001,Тереза Мэй,PER,linearsvc
+ru-1002,Бориса Джонсона,PER,linearsvc
+ru-1002,Брекзит,EVT,linearsvc
+ru-1002,Великобритании,PER,linearsvc
+ru-1002,Дэвид Дэвис,PER,linearsvc
+ru-1002,ЕС,ORG,linearsvc
+ru-1002,Евросоюза,ORG,linearsvc
+ru-1002,Тереза Мей,PER,linearsvc
+ru-1003,Борис Джонсон,PER,linearsvc
+ru-1003,Великобритании,PER,linearsvc
+ru-1003,Даунинг-Стрит,PER,linearsvc
+ru-1003,Джонсона,PER,linearsvc
+ru-1003,Дэвид Дэвис,PER,linearsvc
+ru-1003,Евросоюза,PER,linearsvc
+ru-1003,Мэй,PER,linearsvc
+ru-1003,Рейтер,PER,linearsvc
+ru-1003,Тереза Мэй,PER,linearsvc
+ru-1003,брекзита,PER,linearsvc
+ru-1004,Brexit,ORG,linearsvc
+ru-1004,Борис Джонсон,PER,linearsvc
+ru-1004,Германии,ORG,linearsvc
+ru-1004,Джонсон,PER,linearsvc
+ru-1004,Джонсона,PER,linearsvc
+ru-1004,Дэвид Дэвис,PER,linearsvc
+ru-1004,Дэвис,PER,linearsvc
+ru-1004,ЕС,ORG,linearsvc
+ru-1004,Евросоюзом,ORG,linearsvc
+ru-1004,Западных Балкан,ORG,linearsvc
+ru-1004,Консервативной партии,ORG,linearsvc
+ru-1004,Лондоне,ORG,linearsvc
+ru-1004,МИД Великобритании,ORG,linearsvc
+ru-1004,МИД,ORG,linearsvc
+ru-1004,Мэй,PER,linearsvc
+ru-1004,Польши,ORG,linearsvc
+ru-1004,ТАСС,ORG,linearsvc
+ru-1004,Терезы Мэй,PER,linearsvc
+ru-1005,Brexit,EVT,linearsvc
+ru-1005,Борис Джонсон,PER,linearsvc
+ru-1005,Бориса Джонсона,PER,linearsvc
+ru-1005,Борисом Джонсоном,PER,linearsvc
+ru-1005,Великобритании,PER,linearsvc
+ru-1005,Джонсон,PER,linearsvc
+ru-1005,Джонсона,PER,linearsvc
+ru-1005,Дэвида Дэвиса,PER,linearsvc
+ru-1005,Дэвидом Дэвисом,PER,linearsvc
+ru-1005,Дэвиса,PER,linearsvc
+ru-1005,ЕС,PER,linearsvc
+ru-1005,Евросоюза,PER,linearsvc
+ru-1005,Евросоюзом,PER,linearsvc
+ru-1005,МИД,PER,linearsvc
+ru-1005,Мэй,PER,linearsvc
+ru-1005,Тереза Мэй,PER,linearsvc
+ru-1006,Brexit,PER,linearsvc
+ru-1006,Facebook,PRO,linearsvc
+ru-1006,Борис Джонсон,PER,linearsvc
+ru-1006,Бориса Джонсона,PER,linearsvc
+ru-1006,Британии,PER,linearsvc
+ru-1006,Великобритании,PER,linearsvc
+ru-1006,Джонсона,PER,linearsvc
+ru-1006,Захарова,PER,linearsvc
+ru-1006,Захаровой,PER,linearsvc
+ru-1006,МИД России,PER,linearsvc
+ru-1006,Мария Захарова,PER,linearsvc
+ru-1006,Мэй,PER,linearsvc
+ru-1006,Т. Мэй,PER,linearsvc
